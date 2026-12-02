@@ -172,20 +172,20 @@ const deliveries = [
   },
 
  {
-    trackingCode: "Uk954737569EU",
-    estimatedDelivery: "06-05-2026T10:00:00Z",
+    trackingCode: "Uk9737569EU",
+    estimatedDelivery: "12-02-2026T10:00:00Z",
     customs: "",
     shipper: {
       name: "CETAPHIL",
-      phone: "+44 7832 933672",
-      address: "Glasgow Airport (GLA), Paisley, Scotland, United Kingdom",
+      phone: "",
+      address: "Galderma SA Zählerweg 106300 Zug Switzerland",
       email: "cetaphilskincarecollaborations@gmail.com"
     },
     receiver: {
-      name: "Newton Rene Larrieux",
-      phone: "+50 932760952",
-      address: "8435 NW 68TH ST MEDLEY FL 33166 , United states",
-      email: "reneelarrieux6@gmail.com"
+      name: "Jocelyn Cabello",
+      phone: "3233959246",
+      address: "3286 Burton Avenue Apt.D Lynwood, CA 90262",
+      email: "michaellemacias@gmail.com"
     },
     shipment: {
       weight: "4.5 kg",
@@ -194,22 +194,22 @@ const deliveries = [
       mode: "Air",
       product: "skincare",
       quantity: 30,
-      paymentMode: "E-Transfer",
-      totalFreight: "$350",
+      paymentMode: "zelle",
+      totalFreight: "$590",
       carrier: "Air Carrier (Nova445763222)",
       carrierRef: "AC445763222",
       departureTime: "06:00",
-      origin: "London",
+      origin: "Switzerland",
       destination: "USA",
-      pickupDate: "06-05-2026",
+      pickupDate: "12-05-2026",
       pickupTime: "12:00",
-      status: "Delivered",
-      comments: "Package delivered at Airport",
+      status: "customs clearance",
+      comments: "Package at Airport Facility",
       agentName: "Jason Moore",
       shipmentType: "Air Cargo"
     },
     events: [
-      { time: "2026-06-05T04:00:00Z", status: "Delivered", location: "Southwest Florida International Airport (RSW), Fort Myers, Florida, USA", coords: [26.5362, -81.7552], details: "Package successfully delivered to Southwest Florida International Airport (RSW)." },
+      { time: "2026-12-05T04:00:00Z", status: "Awaiting Clearance", location: "Zurich Airport (ZRH), Switzerland", coords: [47.4581, 8.5555], details: "Package is currently awaiting customs clearance at Zurich Airport (ZRH), Switzerland." },
     ]
   },
 
