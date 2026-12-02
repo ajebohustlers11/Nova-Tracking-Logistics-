@@ -203,13 +203,13 @@ const deliveries = [
       destination: "USA",
       pickupDate: "12-05-2026",
       pickupTime: "12:00",
-      status: "customs clearance",
+      status: "Processing",
       comments: "Package at Airport Facility",
       agentName: "Jason Moore",
       shipmentType: "Air Cargo"
     },
     events: [
-      { time: "2026-12-05T04:00:00Z", status: "Awaiting Clearance", location: "Zurich Airport (ZRH), Switzerland", coords: [47.4581, 8.5555], details: "Package is currently awaiting customs clearance at Zurich Airport (ZRH), Switzerland." },
+      { time: "2026-12-05T04:00:00Z", status: "Awaiting Clearance", location: "Zurich Airport (ZRH), Switzerland", coords: [47.4555, 8.5630], details: "Package is currently awaiting customs clearance at Zurich Airport (ZRH), Switzerland." },
     ]
   },
 
